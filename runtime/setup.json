@@ -3,20 +3,28 @@
     "extensionId": "jjfjanhhhpgmcheeplmmapiglocofbdo"
   },
   "hub": {
-    "version": "0.15.1",
-    "url": "https://downloads.getpeka.com/hub/v0.15.1/",
+    "version": "0.15.2",
+    "url": "https://downloads.getpeka.com/hub/v0.15.2/",
     "files": {
       "windows-x64": {
         "file": "peka-hub-windows-x64.tar.gz",
-        "sha256": "000372dee4eab710a398c90ef10c5352f642e9dce742c94246bd30f7ee95fde3"
+        "sha256": "08363e55ebfca272cfb75e98c6f70bca930b939338d4bead421380ad979ad5f5"
       },
       "darwin-arm64": {
         "file": "peka-hub-darwin-arm64.tar.gz",
-        "sha256": "4deb38450ce91fb937a0a151952dfd5aead564b04c3a5fbd4503a71bca83722a"
+        "sha256": "6651b3517813c153e8fc5a7270da767f699148420c6e6ef61cee5bd752286c10"
       },
       "darwin-x64": {
         "file": "peka-hub-darwin-x64.tar.gz",
-        "sha256": "bce0ed26f9978fa90182ac2ac97c9eae7e14bce2b1e4586cb7f0b409c19f2269"
+        "sha256": "2ae8536a69fedb2d71a444a9c9427ce51fb9801b02297d36ad563bafbb1140d9"
+      },
+      "linux-x64": {
+        "file": "peka-hub-linux-x64.tar.gz",
+        "sha256": "054a9a9a73a7990a193109744ae01d030926e0ca2385e5e8094602d4bf4f2451"
+      },
+      "linux-arm64": {
+        "file": "peka-hub-linux-arm64.tar.gz",
+        "sha256": "40087788ca6f7900bbce5250dadbd524fc34afb3db6aae13294b27dacd4b0710"
       }
     }
   }
